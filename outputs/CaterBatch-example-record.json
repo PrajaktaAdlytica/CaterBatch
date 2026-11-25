@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "label": "DEMO · SIMULATED DATA",
+  "case_id": "BP-017",
+  "organization": "Alder Court Catering",
+  "site": "Finch Court Campus",
+  "service": {"date": "2026-11-17", "window": "lunch", "time_basis": "fictional site-local time"},
+  "sources": [
+    {"id": "COV-17", "version": 1, "recorded": "2026-11-17T08:30", "evidence": "360 scheduled covers"},
+    {"id": "PREP-17", "version": 1, "recorded": "2026-11-17T10:20", "evidence": "180 portions already committed"},
+    {"id": "COV-17", "version": 2, "recorded": "2026-11-17T10:40", "evidence": "Organizer revised expected attendance to 300 covers"},
+    {"id": "YLD-04", "version": 2, "checked": "2026-11-17T10:42", "evidence": "One portion per cover and 30 portions per pan"},
+    {"id": "KIT-17", "version": 3, "checked": "2026-11-17T10:42", "evidence": "Six free slots at 11:00 and a cook assigned"}
+  ],
+  "inputs": {"baseline_covers": 360, "revised_covers": 300, "committed_portions": 180, "portions_per_pan": 30, "free_slots": 6, "cook_assigned": true},
+  "alternatives": [
+    {"plan": "A", "second_batch_start": "11:00", "second_batch_pans": 6, "second_batch_portions": 180, "total_planned_portions": 360},
+    {"plan": "B", "second_batch_start": "11:00", "second_batch_pans": 4, "second_batch_portions": 120, "total_planned_portions": 300}
+  ],
+  "proposed_finding": "Resize batch two to four pans. 300 expected covers less 180 committed portions leaves 120 portions at 30 per pan.",
+  "unresolved_gap": null,
+  "assigned_reviewer": {"name": "Mira Vale", "role": "Kitchen manager"},
+  "decision": {"state": "approved", "plan": "B", "reviewed_at": "2026-11-17T10:45", "prep_sheet": "PR-17 v2"},
+  "history": [
+    {"at": "2026-11-17T10:40", "event": "Count revised"},
+    {"at": "2026-11-17T10:42", "event": "Yield, equipment and staffing checked"},
+    {"at": "2026-11-17T10:45", "event": "Kitchen manager approved revised second batch"}
+  ],
+  "next_action": "Hand PR-17 v2 to the site production planner",
+  "related_open_case": {"id": "BP-018", "service_date": "2026-11-18", "state": "blocked", "gap": "Rack availability unconfirmed", "owner": "Site foodservice manager"},
+  "export_status": "exported fictional example"
+}
