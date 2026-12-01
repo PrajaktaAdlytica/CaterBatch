@@ -74,3 +74,4 @@ html{scroll-padding-top:calc(var(--nav-height,72px) + 12px)}
   .nav-group>button{width:100%;justify-content:space-between}
   .nav-panel{position:static;transform:none;width:100%;box-shadow:none}
 }
+.funding-notice{background:#e3ebc1;color:#153d30;padding:9px var(--g);display:flex;align-items:center;justify-content:center;gap:12px;font:600 13px/1.4 var(--ui)}.funding-notice time{font-variant-numeric:tabular-nums;font-size:11px}.funding-notice a{text-underline-offset:3px}.company-contact{font:normal 14px/1.6 var(--ui);margin:16px 0}.company-contact span{display:inline-block;margin-top:5px}.press-story{max-width:900px}.press-story h1{font-size:clamp(44px,6vw,80px)}.press-story h2{font-size:clamp(31px,4vw,48px);margin:35px 0 14px}.press-story p{margin:18px 0}.press-story p,.press-story address{max-width:66ch}
